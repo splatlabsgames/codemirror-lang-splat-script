@@ -1,6 +1,6 @@
 {
   "name": "@splatscript/codemirror",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Splat Script language support for the CodeMirror 6 code editor.",
   "keywords": [
     "codemirror",

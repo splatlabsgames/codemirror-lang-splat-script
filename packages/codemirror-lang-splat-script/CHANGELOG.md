@@ -5,6 +5,8 @@ here. While the version starts with `0.`, any release may change the API.
 
 ## Unreleased
 
+## 0.2.1 (2027-01-02)
+
 - Nothing in the package changed. This is the first version published from GitHub since the repository was renamed `splatscript-codemirror`.
 
 ## 0.2.0 (2027-01-02)
