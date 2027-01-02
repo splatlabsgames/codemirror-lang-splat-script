@@ -5,6 +5,8 @@ here. While the version starts with `0.`, any release may change the API.
 
 ## Unreleased
 
+## 0.2.0 (2027-01-02)
+
 - **The package has a new name: `@splatscript/codemirror`.** It was `@splatlabsgames/codemirror-lang-splat-script`, which gets no more versions. Install the new name and change the imports to it. Everything it exports is the same.
 - **It works with `@splatscript/language`, the language's new name, from 0.17.0.** It no longer works with `@splatlabsgames/splat-script`: install `@splatscript/language` beside it instead.
 
