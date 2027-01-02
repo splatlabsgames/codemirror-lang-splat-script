@@ -21,11 +21,8 @@ import {
 } from "@codemirror/language";
 import { EditorState } from "@codemirror/state";
 import { EditorView } from "@codemirror/view";
-import { SPLAT_LABS } from "@splatlabsgames/splat-labs-vocabulary";
-import {
-  createSplatScript,
-  SCRIPT_FEATURES,
-} from "@splatlabsgames/splat-script";
+import { SPLAT_LABS } from "@splatscript/splat-labs-vocabulary";
+import { createSplatScript, SCRIPT_FEATURES } from "@splatscript/language";
 
 import { splatscript } from "../src";
 import { TOUR } from "./support/scripts";

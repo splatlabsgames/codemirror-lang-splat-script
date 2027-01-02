@@ -1,9 +1,12 @@
 # Changelog
 
-All notable changes to `@splatlabsgames/codemirror-lang-splat-script` are listed
+All notable changes to `@splatscript/codemirror` are listed
 here. While the version starts with `0.`, any release may change the API.
 
 ## Unreleased
+
+- **The package has a new name: `@splatscript/codemirror`.** It was `@splatlabsgames/codemirror-lang-splat-script`, which gets no more versions. Install the new name and change the imports to it. Everything it exports is the same.
+- **It works with `@splatscript/language`, the language's new name, from 0.17.0.** It no longer works with `@splatlabsgames/splat-script`: install `@splatscript/language` beside it instead.
 
 ## 0.1.0 (2027-01-01)
 

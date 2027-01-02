@@ -10,12 +10,12 @@ import { oneDarkHighlightStyle } from "@codemirror/theme-one-dark";
 import { EditorState } from "@codemirror/state";
 import type { Tree } from "@lezer/common";
 import { highlightTree, tagHighlighter, tags } from "@lezer/highlight";
-import { SPLAT_LABS } from "@splatlabsgames/splat-labs-vocabulary";
+import { SPLAT_LABS } from "@splatscript/splat-labs-vocabulary";
 import {
   createSplatScript,
   defineVocabulary,
   SCRIPT_FEATURES,
-} from "@splatlabsgames/splat-script";
+} from "@splatscript/language";
 import { createSplatScript as createOldest } from "splat-script-oldest";
 
 import {

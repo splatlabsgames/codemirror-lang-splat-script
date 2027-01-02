@@ -1,4 +1,4 @@
-import type { SplatScript } from "@splatlabsgames/splat-script";
+import type { SplatScript } from "@splatscript/language";
 import { languageDataProp, indentNodeProp } from "@codemirror/language";
 import {
   type Input,

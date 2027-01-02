@@ -8,12 +8,12 @@ Splat Script is a scripting language for games that reads like plain English.
 It comes from [Splat Labs](https://splatlabs.games), where kids use it to tell
 the characters in their games what to do.
 
-![A guard's script in the editor, in a light and a dark theme](https://raw.githubusercontent.com/splatlabsgames/codemirror-lang-splat-script/main/packages/codemirror-lang-splat-script/images/example.png)
+![A guard's script in the editor, in a light and a dark theme](https://raw.githubusercontent.com/splatlabsgames/splatscript-codemirror/main/packages/codemirror-lang-splat-script/images/example.png)
 
 ## Install
 
 ```bash
-npm install @splatlabsgames/codemirror-lang-splat-script @splatlabsgames/splat-script codemirror
+npm install @splatscript/codemirror @splatscript/language codemirror
 ```
 
 ## Use
@@ -23,8 +23,8 @@ an extension for the editor.
 
 ```ts
 import { basicSetup, EditorView } from "codemirror";
-import { createSplatScript } from "@splatlabsgames/splat-script";
-import { splatscript } from "@splatlabsgames/codemirror-lang-splat-script";
+import { createSplatScript } from "@splatscript/language";
+import { splatscript } from "@splatscript/codemirror";
 
 const splat = createSplatScript({
   name: "my-game",
@@ -47,9 +47,9 @@ const view = new EditorView({
 ```
 
 The words are your game's
-[vocabulary](https://www.npmjs.com/package/@splatlabsgames/splat-script). For
+[vocabulary](https://www.npmjs.com/package/@splatscript/language). For
 the words of the Splat Labs games, use
-[`@splatlabsgames/splat-labs-vocabulary`](https://www.npmjs.com/package/@splatlabsgames/splat-labs-vocabulary):
+[`@splatscript/splat-labs-vocabulary`](https://www.npmjs.com/package/@splatscript/splat-labs-vocabulary):
 
 ```js
 const splat = createSplatScript(SPLAT_LABS);
@@ -63,7 +63,7 @@ a step (`jump`) and a mode (`patrol`), use Splat Script's own tags:
 ```ts
 import { HighlightStyle, syntaxHighlighting } from "@codemirror/language";
 import { tags } from "@lezer/highlight";
-import { splatscriptTags } from "@splatlabsgames/codemirror-lang-splat-script";
+import { splatscriptTags } from "@splatscript/codemirror";
 
 const colors = syntaxHighlighting(
   HighlightStyle.define([
@@ -112,11 +112,11 @@ const colors = syntaxHighlighting(
   Splat Script takes unless a game says otherwise, that is about 5 milliseconds.
   Typing in one of several thousand lines is slow.
 - **It doesn't check scripts.** For problems to underline, use
-  [`parse`](https://www.npmjs.com/package/@splatlabsgames/splat-script) and
+  [`parse`](https://www.npmjs.com/package/@splatscript/language) and
   `@codemirror/lint`.
 
 Something has the wrong color? Tell us in the
-[issues](https://github.com/splatlabsgames/codemirror-lang-splat-script/issues),
+[issues](https://github.com/splatlabsgames/splatscript-codemirror/issues),
 with the line it is on.
 
 ## License

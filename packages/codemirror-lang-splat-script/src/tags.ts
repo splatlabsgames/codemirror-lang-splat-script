@@ -1,4 +1,4 @@
-import type { ScriptPartRole } from "@splatlabsgames/splat-script";
+import type { ScriptPartRole } from "@splatscript/language";
 import { Tag, tags as t } from "@lezer/highlight";
 
 /** A part of a script that gets a color: every role but plain text. */

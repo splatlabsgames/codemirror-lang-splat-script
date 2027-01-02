@@ -39,12 +39,12 @@ importers:
       '@codemirror/view':
         specifier: ^6.44.5
         version: 6.44.5
-      '@splatlabsgames/splat-labs-vocabulary':
-        specifier: 0.14.0
-        version: 0.14.0
-      '@splatlabsgames/splat-script':
-        specifier: 0.16.0
-        version: 0.16.0
+      '@splatscript/language':
+        specifier: 0.17.0
+        version: 0.17.0
+      '@splatscript/splat-labs-vocabulary':
+        specifier: 0.15.0
+        version: 0.15.0
       '@types/jsdom':
         specifier: ^28.0.0
         version: 28.0.3
@@ -70,8 +70,8 @@ importers:
         specifier: ^28.1.0
         version: 28.1.0
       splat-script-oldest:
-        specifier: npm:@splatlabsgames/splat-script@0.15.0
-        version: '@splatlabsgames/splat-script@0.15.0'
+        specifier: npm:@splatscript/language@0.17.0
+        version: '@splatscript/language@0.17.0'
       tsdown:
         specifier: 0.21.10
         version: 0.21.10(typescript@5.9.3)
@@ -665,19 +665,14 @@ packages:
   '@rtsao/scc@1.1.0':
     resolution: {integrity: sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==}
 
-  '@splatlabsgames/splat-labs-vocabulary@0.14.0':
-    resolution: {integrity: sha512-84BkcHNeoCtFVT2J8fnNkjKxI0i2/2flw1o3bGuWzQjG+tfrjfGtYgZ63axJwwv74Gi2t8aFSSmAS5coygExdw==}
-    engines: {node: '>=20'}
-
-  '@splatlabsgames/splat-script@0.15.0':
-    resolution: {integrity: sha512-8y6pB10irri5xE7x4MsOE+5ddN8BaWQai0bRHY/FU8asaNDUZbiBpYOi7PHM0+KBx/HJK0tu59klerrc9kWi/Q==}
+  '@splatscript/language@0.17.0':
+    resolution: {integrity: sha512-xWi7oPy4tB+2A4zeGh3B8yUVVHgbViTZQ0ZVwF2eSG33YrvWlnrDiAQh0yoH3me8u/Z5SI4jvzRvfxMBOvSRdQ==}
     engines: {node: '>=20'}
     hasBin: true
 
-  '@splatlabsgames/splat-script@0.16.0':
-    resolution: {integrity: sha512-Ef+MP6qjCB+SAbMn8B5g/P8+E5NJiQDkAZOJVMYRtAy8WtFnQsVQduR2CnDol/dMrD90mieJsfg/5cz4TyNR6Q==}
+  '@splatscript/splat-labs-vocabulary@0.15.0':
+    resolution: {integrity: sha512-qfUlq76Mf0lEKbnjzXYnoSKIZKlZLuvvmXYWBcu4lj5KSC/RiwX9NBEY0bi/uSaTgdNmvDbjJ+BbkeBSNu7UWQ==}
     engines: {node: '>=20'}
-    hasBin: true
 
   '@tybys/wasm-util@0.11.3':
     resolution: {integrity: sha512-XH2aTATkLWMdOSvCl33Ntplqo75WQThGtsY1Qo7Fw7tMVh4HimC06fVYlZnErRZbBUNvmK5caxo3CZJxyHTsiQ==}
@@ -2773,13 +2768,11 @@ snapshots:
 
   '@rtsao/scc@1.1.0': {}
 
-  '@splatlabsgames/splat-labs-vocabulary@0.14.0':
+  '@splatscript/language@0.17.0': {}
+
+  '@splatscript/splat-labs-vocabulary@0.15.0':
     dependencies:
-      '@splatlabsgames/splat-script': 0.16.0
-
-  '@splatlabsgames/splat-script@0.15.0': {}
-
-  '@splatlabsgames/splat-script@0.16.0': {}
+      '@splatscript/language': 0.17.0
 
   '@tybys/wasm-util@0.11.3':
     optional: true

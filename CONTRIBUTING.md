@@ -14,9 +14,9 @@ pnpm check    # format, lint, types, tests, and the package as it is published
 
 - **The language says what a word is.** This package asks Splat Script's `roles`
   and has no words or patterns of its own for colors. A wrong color is fixed in
-  [splat-script](https://github.com/splatlabsgames/splat-script).
+  [splatscript-language](https://github.com/splatlabsgames/splatscript-language).
 - **An app has one parser.** The app makes its Splat Script and hands it over, so
-  `src` imports only types from `@splatlabsgames/splat-script`. Lint checks it.
+  `src` imports only types from `@splatscript/language`. Lint checks it.
 - **It works with a range of versions.** The tests run with the newest Splat
   Script and with the oldest that `peerDependencies` allows, which is
   `splat-script-oldest` in `devDependencies`. Change the two together.
@@ -32,7 +32,7 @@ pnpm check    # format, lint, types, tests, and the package as it is published
 New words need nothing here: they come with the app's own Splat Script. A new
 _kind_ of part, in `ScriptPartRole`, does. It shows as plain text until it has a
 tag in `src/tags.ts` and a line in the README's table. The types fail until it
-does, once `@splatlabsgames/splat-script` is raised in `devDependencies`.
+does, once `@splatscript/language` is raised in `devDependencies`.
 
 ## Releasing
 

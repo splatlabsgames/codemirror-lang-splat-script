@@ -15,7 +15,7 @@ const config = [
         {
           paths: [
             {
-              name: "@splatlabsgames/splat-script",
+              name: "@splatscript/language",
               message: "Import only its types.",
               allowTypeImports: true,
             },

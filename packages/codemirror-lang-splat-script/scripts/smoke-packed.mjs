@@ -10,7 +10,7 @@ const jsdom = import.meta.resolve("jsdom");
 
 smokePacked({
   packageDir: path.resolve(here, ".."),
-  beside: ["@splatlabsgames/splat-script", "codemirror"],
+  beside: ["@splatscript/language", "codemirror"],
   before: `
 import jsdom from ${JSON.stringify(pathToFileURL(fileURLToPath(jsdom)).href)};
 const { window } = new jsdom.JSDOM("<body></body>", { pretendToBeVisual: true });

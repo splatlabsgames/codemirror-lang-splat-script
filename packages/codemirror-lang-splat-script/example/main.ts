@@ -1,8 +1,8 @@
 /** The same script in two editors, to type in. */
 import { oneDark } from "@codemirror/theme-one-dark";
 import { basicSetup, EditorView } from "codemirror";
-import { SPLAT_LABS } from "@splatlabsgames/splat-labs-vocabulary";
-import { createSplatScript } from "@splatlabsgames/splat-script";
+import { SPLAT_LABS } from "@splatscript/splat-labs-vocabulary";
+import { createSplatScript } from "@splatscript/language";
 
 import { splatscript } from "../src";
 
